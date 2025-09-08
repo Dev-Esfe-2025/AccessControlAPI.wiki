@@ -14,7 +14,6 @@
 - [05 - Repositorios e Infrastructure](05-Repositorios-Infrastructure)
 - [06 - Servicio de Autenticación (JWT)](06-Servicio-Autenticacion-JWT)
 - [07 - Controladores y Endpoints](07-Controladores-EndPoints)
-- [08 - Migraciones y BD](08-Migraciones-BD)
 
 
 ## ✅ Extras
